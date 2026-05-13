@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renovatio — Premium Backyard Renovation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">RENOVATIO</a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Free Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=85" alt="Luxury Backyard" class="hero-img">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-body">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Premium Outdoor Renovation
+      </div>
+      <h1 class="hero-title reveal">
+        <span>WE SHAPE</span>
+        <span class="hero-title-accent">SPACES</span>
+      </h1>
+      <p class="hero-sub reveal">Transform your backyard into a breathtaking outdoor sanctuary crafted to the highest standard of design and craftsmanship.</p>
+      <div class="hero-actions reveal">
+        <a href="#portfolio" class="btn-primary">Explore Work</a>
+        <a href="#contact" class="btn-ghost">Get in Touch <span class="arrow">→</span></a>
+      </div>
+    </div>
+
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <span class="stat-n" data-target="23">0</span>
+        <span class="stat-label">Years<br>Experience</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-n" data-target="840">0</span>
+        <span class="stat-label">Projects<br>Completed</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-n" data-target="98">0</span>
+        <span class="stat-label">Client<br>Satisfaction %</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat">
+        <span class="stat-n" data-target="46">0</span>
+        <span class="stat-label">Design<br>Awards</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-track"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ MARQUEE ═══════════════════ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Landscape Design</span><span class="sep">✦</span>
+      <span>Pool &amp; Water Features</span><span class="sep">✦</span>
+      <span>Outdoor Kitchens</span><span class="sep">✦</span>
+      <span>Hardscaping</span><span class="sep">✦</span>
+      <span>Smart Irrigation</span><span class="sep">✦</span>
+      <span>Lighting Design</span><span class="sep">✦</span>
+      <span>Garden Maintenance</span><span class="sep">✦</span>
+      <span>Landscape Design</span><span class="sep">✦</span>
+      <span>Pool &amp; Water Features</span><span class="sep">✦</span>
+      <span>Outdoor Kitchens</span><span class="sep">✦</span>
+      <span>Hardscaping</span><span class="sep">✦</span>
+      <span>Smart Irrigation</span><span class="sep">✦</span>
+      <span>Lighting Design</span><span class="sep">✦</span>
+      <span>Garden Maintenance</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ SCROLL VIDEO TRANSFORMATION ═══════════════════ -->
+  <section class="vid-scroll" id="transformation">
+    <div class="vid-sticky">
+
+      <video id="scrollVid"
+             src="assets/timelapse.mp4"
+             muted playsinline preload="auto"
+             class="vid-el"></video>
+
+      <!-- Layered overlays -->
+      <div class="vid-vignette"></div>
+      <div class="vid-gradient-top"></div>
+      <div class="vid-gradient-bottom"></div>
+
+      <!-- Top-left eyebrow -->
+      <div class="vid-eyebrow">
+        <span class="vid-pulse-dot"></span>
+        <span>The Transformation</span>
+      </div>
+
+      <!-- Top-right progress counter -->
+      <div class="vid-counter">
+        <span id="vidPct">0</span><span class="vid-counter-sym">%</span>
+      </div>
+
+      <!-- Center scroll prompt — fades out on scroll -->
+      <div class="vid-hint" id="vidHint">
+        <p class="vid-hint-label">Scroll to witness the transformation</p>
+        <div class="vid-hint-arrow">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Stage label — changes at thresholds -->
+      <div class="vid-stage" id="vidStage">
+        <div class="vid-stage-line"></div>
+        <span id="vidStageText">BEFORE</span>
+      </div>
+
+      <!-- Bottom progress bar -->
+      <div class="vid-bar-wrap">
+        <div class="vid-bar-track">
+          <div class="vid-bar-fill" id="vidBarFill"></div>
+          <div class="vid-bar-glow" id="vidBarGlow"></div>
+        </div>
+      </div>
+
+      <!-- End CTA — slides up when complete -->
+      <div class="vid-cta" id="vidCta">
+        <p>Transformation complete</p>
+        <a href="#projects" class="vid-cta-btn">Explore Our Projects ↓</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ RECENT PROJECTS ═══════════════════ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">What We've Done</p>
+        <h2 class="section-title">Our Latest <em>Projects</em></h2>
+        <p class="section-desc">Explore our most recent transformations — from intimate garden retreats to expansive luxury estates.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Featured -->
+        <article class="proj-card proj-featured reveal">
+          <div class="proj-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80" alt="Modern Pool Retreat" loading="lazy">
+            <div class="proj-img-overlay">
+              <a href="#" class="proj-view-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags">
+              <span class="tag">Residential</span>
+              <span class="tag">Pool</span>
+            </div>
+            <h3>Modern Pool Retreat</h3>
+            <p class="proj-location">Beverly Hills, CA &mdash; 2024</p>
+          </div>
+        </article>
+
+        <article class="proj-card reveal">
+          <div class="proj-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Garden Sanctuary" loading="lazy">
+            <div class="proj-img-overlay">
+              <a href="#" class="proj-view-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span class="tag">Garden</span></div>
+            <h3>Garden Sanctuary</h3>
+            <p class="proj-location">Malibu, CA &mdash; 2024</p>
+          </div>
+        </article>
+
+        <article class="proj-card reveal">
+          <div class="proj-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Outdoor Kitchen" loading="lazy">
+            <div class="proj-img-overlay">
+              <a href="#" class="proj-view-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags"><span class="tag">Outdoor Living</span></div>
+            <h3>Outdoor Kitchen &amp; Patio</h3>
+            <p class="proj-location">Santa Monica, CA &mdash; 2023</p>
+          </div>
+        </article>
+
+        <article class="proj-card reveal">
+          <div class="proj-img-wrap">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Zen Garden Escape" loading="lazy">
+            <div class="proj-img-overlay">
+              <a href="#" class="proj-view-btn">View Project →</a>
+            </div>
+          </div>
+          <div class="proj-meta">
+            <div class="proj-tags">
+              <span class="tag">Zen</span>
+              <span class="tag">Japanese</span>
+            </div>
+            <h3>Zen Garden Escape</h3>
+            <p class="proj-location">Pasadena, CA &mdash; 2023</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-cta reveal">
+        <a href="#portfolio" class="btn-outline">View All Projects <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT SPLIT ═══════════════════ -->
+  <section class="about-split section">
+    <div class="about-img-col reveal">
+      <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&q=80" alt="Luxury pool" loading="lazy">
+      <div class="about-img-badge">
+        <span class="badge-num">23</span>
+        <span class="badge-text">Years of excellence</span>
+      </div>
+    </div>
+    <div class="about-text-col reveal">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">Professional<br><em>Service,</em><br>Exceptional Results</h2>
+      <p class="about-body">Since 2001, Renovatio has been the trusted choice for homeowners who demand nothing but the best. We combine design artistry with technical mastery to create outdoor spaces that are both beautiful and enduring.</p>
+      <div class="about-grid">
+        <div class="about-feat">
+          <span class="feat-icon">◈</span>
+          <strong>Award-Winning Design</strong>
+          <p>Recognized by the American Society of Landscape Architects for design excellence.</p>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">◈</span>
+          <strong>Certified Craftsmen</strong>
+          <p>Every project is executed by fully licensed, insured, and trained professionals.</p>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">◈</span>
+          <strong>5-Year Guarantee</strong>
+          <p>We stand behind our work with an industry-leading quality assurance warranty.</p>
+        </div>
+        <div class="about-feat">
+          <span class="feat-icon">◈</span>
+          <strong>Sustainable Practices</strong>
+          <p>Eco-conscious materials and water-smart designs for a greener future.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PORTFOLIO ═══════════════════ -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Gallery</p>
+        <h2 class="section-title">Portfolio <em>Gallery</em></h2>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="garden">Garden</button>
+        <button class="filter-btn" data-filter="pool">Pool &amp; Water</button>
+        <button class="filter-btn" data-filter="outdoor">Outdoor Living</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+      </div>
+
+      <div class="port-grid">
+        <div class="port-item" data-cat="pool">
+          <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=700&q=80" alt="Infinity Pool" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Pool &amp; Water</span>
+            <h4>Infinity Edge Pool</h4>
+          </div>
+        </div>
+        <div class="port-item port-tall" data-cat="garden">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80" alt="English Garden" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Garden</span>
+            <h4>English Garden Design</h4>
+          </div>
+        </div>
+        <div class="port-item" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=700&q=80" alt="Covered Patio" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Outdoor Living</span>
+            <h4>Covered Patio Suite</h4>
+          </div>
+        </div>
+        <div class="port-item" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=700&q=80" alt="Cottage Garden" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Landscape</span>
+            <h4>Cottage Garden Revival</h4>
+          </div>
+        </div>
+        <div class="port-item port-wide" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=900&q=80" alt="Luxury Deck" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Outdoor Living</span>
+            <h4>Luxury Deck &amp; Fire Pit</h4>
+          </div>
+        </div>
+        <div class="port-item" data-cat="pool">
+          <img src="https://images.unsplash.com/photo-1772040942277-b194d9d0b648?w=700&q=80" alt="Luxury hot tub on wooden deck with lush garden" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Pool &amp; Water</span>
+            <h4>Luxury Spa Complex</h4>
+          </div>
+        </div>
+        <div class="port-item" data-cat="garden">
+          <img src="https://images.unsplash.com/photo-1750762286053-28632f48e717?w=700&q=80" alt="Lush tropical backyard garden pathway with palms" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Garden</span>
+            <h4>Tropical Paradise</h4>
+          </div>
+        </div>
+        <div class="port-item" data-cat="landscape">
+          <img src="https://images.unsplash.com/photo-1743465832946-275c446c94be?w=700&q=80" alt="Outdoor seating terrace with picturesque mountain view" loading="lazy">
+          <div class="port-hover">
+            <span class="port-cat">Landscape</span>
+            <h4>Mountain View Terrace</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-head centered reveal">
+        <p class="section-eyebrow">Client Stories</p>
+        <h2 class="section-title">What They <em>Say</em></h2>
+        <p class="section-desc">Hear directly from homeowners who trusted us with their most valuable outdoor spaces.</p>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card testi-featured reveal">
+          <div class="testi-quote">&ldquo;</div>
+          <p>Renovatio completely transformed our backyard into something we never imagined possible. The team's attention to detail and commitment to quality is unmatched. We now have an outdoor space that rivals anything we've seen in design magazines. Worth every penny.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=1" alt="Sarah Mitchell">
+            <div class="testi-info">
+              <strong>Sarah Mitchell</strong>
+              <span>Beverly Hills, CA</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">&ldquo;</div>
+          <p>The pool and patio renovation exceeded every expectation. Professional team, on-time delivery, and the result is absolutely breathtaking.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=3" alt="James Keller">
+            <div class="testi-info">
+              <strong>James Keller</strong>
+              <span>Malibu, CA</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">&ldquo;</div>
+          <p>From concept to completion, Renovatio guided us every step of the way. Our garden sanctuary is now the heart of our entire home.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=5" alt="Elena Perez">
+            <div class="testi-info">
+              <strong>Elena Perez</strong>
+              <span>Santa Monica, CA</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">&ldquo;</div>
+          <p>Truly premium service. They listened to our vision and delivered something even better. The craftsmanship and quality of materials is extraordinary.</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/56?img=8" alt="David Lau">
+            <div class="testi-info">
+              <strong>David Lau</strong>
+              <span>Pasadena, CA</span>
+            </div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PRICING ═══════════════════ -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-head centered reveal">
+        <p class="section-eyebrow">Investment</p>
+        <h2 class="section-title">Transparent <em>Pricing</em></h2>
+        <p class="section-desc">Crafted for every vision — from refreshed gardens to full luxury estate transformations.</p>
+      </div>
+
+      <div class="price-grid">
+        <div class="price-card reveal">
+          <div class="price-top">
+            <span class="plan-name">Essential</span>
+            <div class="plan-price">
+              <span class="price-from">From</span>
+              <span class="price-val">$8,500</span>
+            </div>
+            <p>Perfect for a refreshed outdoor space and garden enhancement.</p>
+          </div>
+          <ul class="price-list">
+            <li><span class="check">✓</span> Initial design consultation</li>
+            <li><span class="check">✓</span> Landscape planning &amp; layout</li>
+            <li><span class="check">✓</span> Plant selection &amp; installation</li>
+            <li><span class="check">✓</span> Basic irrigation system</li>
+            <li><span class="check">✓</span> Pathway &amp; edging work</li>
+            <li><span class="check">✓</span> 6-month maintenance support</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+
+        <div class="price-card price-featured reveal">
+          <div class="price-badge">Most Popular</div>
+          <div class="price-top">
+            <span class="plan-name">Signature</span>
+            <div class="plan-price">
+              <span class="price-from">From</span>
+              <span class="price-val">$24,000</span>
+            </div>
+            <p>Our most popular complete outdoor living transformation.</p>
+          </div>
+          <ul class="price-list">
+            <li><span class="check">✓</span> Full design &amp; 3D visualization</li>
+            <li><span class="check">✓</span> Custom hardscaping &amp; patios</li>
+            <li><span class="check">✓</span> Outdoor kitchen or fire feature</li>
+            <li><span class="check">✓</span> Advanced lighting system</li>
+            <li><span class="check">✓</span> Premium plant installation</li>
+            <li><span class="check">✓</span> Smart irrigation system</li>
+            <li><span class="check">✓</span> 12-month maintenance plan</li>
+          </ul>
+          <a href="#contact" class="btn-plan btn-plan-featured">Get Started</a>
+        </div>
+
+        <div class="price-card reveal">
+          <div class="price-top">
+            <span class="plan-name">Prestige</span>
+            <div class="plan-price">
+              <span class="price-from">From</span>
+              <span class="price-val">$65,000</span>
+            </div>
+            <p>The ultimate estate transformation. Absolutely no compromises.</p>
+          </div>
+          <ul class="price-list">
+            <li><span class="check">✓</span> White-glove design service</li>
+            <li><span class="check">✓</span> Custom pool &amp; water features</li>
+            <li><span class="check">✓</span> Full outdoor entertainment suite</li>
+            <li><span class="check">✓</span> Smart home outdoor integration</li>
+            <li><span class="check">✓</span> Premium materials &amp; finishes</li>
+            <li><span class="check">✓</span> Dedicated project manager</li>
+            <li><span class="check">✓</span> 24-month full maintenance</li>
+            <li><span class="check">✓</span> Priority scheduling</li>
+          </ul>
+          <a href="#contact" class="btn-plan">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CTA BANNER ═══════════════════ -->
+  <section class="cta-section">
+    <div class="cta-media">
+      <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1920&q=80" alt="Beautiful Garden" loading="lazy">
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="cta-body reveal">
+      <p class="section-eyebrow">Ready to Begin?</p>
+      <h2 class="cta-title">Let's Build Your<br><em>Dream Backyard</em></h2>
+      <a href="#contact" class="btn-primary large">Schedule a Free Consultation</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2 class="section-title">Start Your<br><em>Project</em></h2>
+          <p class="contact-intro">Our design team is ready to bring your vision to life. Schedule a free consultation today — no obligation.</p>
+
+          <div class="contact-info">
+            <div class="ci-item">
+              <span class="ci-icon">◉</span>
+              <div>
+                <strong>Visit Us</strong>
+                <span>1245 Garden Ave, Beverly Hills, CA 90210</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">◉</span>
+              <div>
+                <strong>Call Us</strong>
+                <span>+1 (310) 555-0182</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">◉</span>
+              <div>
+                <strong>Email</strong>
+                <span>hello@renovatio.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label>
+                <input type="text" placeholder="John" required>
+              </div>
+              <div class="form-group">
+                <label>Last Name</label>
+                <input type="text" placeholder="Doe" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label>Service Interest</label>
+              <select>
+                <option value="">Select a service...</option>
+                <option>Landscape Design</option>
+                <option>Pool &amp; Water Features</option>
+                <option>Outdoor Kitchen</option>
+                <option>Full Estate Renovation</option>
+                <option>Maintenance Plan</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Tell Us About Your Project</label>
+              <textarea rows="4" placeholder="Describe your dream backyard..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-w">Send Message →</button>
+            <div class="form-success" id="formSuccess">
+              ✓ Thank you! We'll be in touch within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">RENOVATIO</a>
+          <p>Crafting extraordinary outdoor living spaces for discerning homeowners since 2001.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Pinterest">PT</a>
+            <a href="#" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#">Landscape Design</a></li>
+              <li><a href="#">Pool Construction</a></li>
+              <li><a href="#">Outdoor Kitchens</a></li>
+              <li><a href="#">Garden Maintenance</a></li>
+              <li><a href="#">Irrigation Systems</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Team</a></li>
+              <li><a href="#">Portfolio</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Support</h5>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2024 Renovatio. All rights reserved.</span>
+        <span>Crafted with precision &amp; passion.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
